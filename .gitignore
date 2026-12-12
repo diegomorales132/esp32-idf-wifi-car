@@ -1,0 +1,15 @@
+# ESP-IDF generated files
+build/
+managed_components/
+dependencies.lock
+# sdkconfig holds your WiFi name and password once you set them in menuconfig.
+# Only sdkconfig.defaults is tracked.
+sdkconfig
+sdkconfig.old
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.devcontainer/
+.clangd
