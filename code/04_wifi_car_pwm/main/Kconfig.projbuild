@@ -1,0 +1,8 @@
+menu "WiFi Car"
+    config CAR_WIFI_SSID
+        string "WiFi network name (2.4 GHz)"
+        default "YOUR_WIFI_NAME"
+    config CAR_WIFI_PASSWORD
+        string "WiFi password"
+        default "YOUR_WIFI_PASSWORD"
+endmenu
