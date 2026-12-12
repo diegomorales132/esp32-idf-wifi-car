@@ -1,0 +1,2 @@
+# Turn on WebSocket support in the HTTP server (off by default).
+CONFIG_HTTPD_WS_SUPPORT=y
